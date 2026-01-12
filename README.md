@@ -1,5 +1,7 @@
 # CS336: Language Modeling from Scratch
 
+Course Webpage: https://stanford-cs336.github.io/spring2025/
+
 ## Outline:
 
 1. Tokenization
